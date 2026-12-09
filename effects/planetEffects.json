@@ -808,5 +808,15 @@
 		"galacticEffectId": 1434,
 		"name": "NOXIOUS STRAIN (Enemies)",
 		"description": "A strain of Terminids with toxin-secreting glands is lurking on this planet. Prepare to face enemies that strike with incapacitating venom."
+	},
+	"1435": {
+		"galacticEffectId": 1435,
+		"name": "BOTNET SQUADRON (Enemies)",
+		"description": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+	},
+	"1436": {
+		"galacticEffectId": 1436,
+		"name": "BOTNET SQUADRON",
+		"description": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
 	}
 }
